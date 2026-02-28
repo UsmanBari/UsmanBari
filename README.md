@@ -1,8 +1,8 @@
 # 👋 Hi, I’m Usman Bari (@UsmanBari)
 
 - 🎓 I'm a BS Computer Science student at FAST-NUCES, Islamabad (Batch 2027)  
-- 🌐 Currently diving deeper into web development  
-- 💻 Tech I work with: C++, React, Node.js, Express, HTML, CSS, JavaScript  
+- 🌐 Currently diving deeper into web development,python and software engineering  
+- 💻 Tech I work with: Pyhton,Java,C++, React, Node.js, Express, HTML, CSS, JavaScript  
 - 👀 Interested in full-stack development, system design, and problem solving  
 - ❌ Not a big fan of recursion 😅  
 - 📫 Reach me at: usmanbari2005@gmail.com  
