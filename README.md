@@ -1,37 +1,39 @@
-# Usman Bari
+<a href="https://usmanbari-portfolio.netlify.app/"><img src="assets/header.svg" width="100%" alt="Usman Bari, AI engineer. Anyone can build an AI demo. I build AI that holds up when you test it."></a>
 
-**AI engineer building agents that can prove they work.**
+<p align="center">
+  <a href="https://usmanbari-portfolio.netlify.app/"><img src="assets/btn-portfolio.svg" height="46" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/usman-bari-0b6806279/"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn"></a>
+  <a href="mailto:usmanbari2005@gmail.com"><img src="assets/btn-email.svg" height="46" alt="Email"></a>
+</p>
 
-I design agents, retrieval systems and healthcare AI, and test them against real baselines. I work part-time at Acme One and am in my final year of computer science at FAST-NUCES, Islamabad.
+### 👋 Hey, I'm Usman
 
-[Portfolio](https://usmanbari-portfolio.netlify.app/) | [LinkedIn](https://www.linkedin.com/in/usman-bari-0b6806279/) | [Email](mailto:usmanbari2005@gmail.com)
+- 🤖 AI engineer at **Acme One** (part-time), testing AI agents and building AI products
+- 🩺 Leading **ChronicCare AI**, my final year project at **FAST-NUCES**, Islamabad
+- 🧪 I let the model handle language and let plain code handle decisions, then test against a real baseline
+- 🏆 1st in the Rawalpindi Board, FSc Part 1, 2022
 
-## How I build
+### ⭐ Top project
 
-```mermaid
-flowchart LR
-    A["Check-in<br/>AI"] --> B["Compare with record<br/>Rules"] --> C["Decide urgency<br/>Rules"] --> D["Verify<br/>Rules"] --> E["Explain<br/>AI"] --> F["Review<br/>Doctor"]
-```
+<a href="mailto:usmanbari2005@gmail.com?subject=ChronicCare%20AI%20demo"><img src="assets/chroniccare.svg" width="100%" alt="ChronicCare AI pipeline: check in, compare, decide, verify, explain, doctor review. 92% correct on 51 synthetic check-ins and 3 of 3 emergencies caught."></a>
 
-This is the pipeline behind ChronicCare AI. The model handles language, rules make the decision, and a doctor reviews risky or unclear cases.
+<p align="center">The code is private. <a href="mailto:usmanbari2005@gmail.com?subject=ChronicCare%20AI%20demo">Ask me for a demo</a>.</p>
 
-## Selected work
+### 🚀 More work
 
-| Project | What it does | Result |
-|---|---|---|
-| **ChronicCare AI** (private, [ask for a demo](mailto:usmanbari2005@gmail.com?subject=ChronicCare%20AI%20demo)) | Clinical check-in and triage on LangGraph, with FHIR records, voice input and guideline RAG. I lead a team of three | 92% correct on 51 synthetic check-ins, all 3 emergencies caught |
-| [Mizan AI](https://github.com/UsmanBari/mizan-ai) ([live](https://mmizan-ai.netlify.app/)) | Agent that answers questions on Pakistan Stock Exchange filings and cites the page | 88% correct on 243 questions, against about 58% for standard RAG |
-| [Clinical trial screener](https://github.com/UsmanBari/trial-eligibility-transformer) ([demo](https://youtu.be/yTGi0hUCeyk)) | Qwen2.5-1.5B fine-tuned with LoRA to check patients against trial rules | Test accuracy from 17% to 72% |
-| [Baseerah](https://github.com/UsmanBari/Baseerah-) ([live](https://basseerah.netlify.app/)) | Quran, prayer and Hadith app, built at Acme One | Web app, Android app and offline mosque kiosk |
-| [Cutroom](https://github.com/UsmanBari/Cutroom) | Turns written content into short narrated videos | Runs on a laptop without a GPU |
-| [Grant disbursement agents](https://github.com/UsmanBari/nhsg-cash-disbursement-ai-2) | A verifier agent and a disbursing agent process grant cases | Policy is decided in code, not by the model |
-| [Image restoration studio](https://github.com/UsmanBari/genai-restoration-studio) ([demo](https://youtu.be/AfU6j4_NIp0)) | Autoencoders, a mixture of experts and a GAN | Runs in the browser with FastAPI and React |
-| [Enterprise RAG Assistant](https://github.com/UsmanBari/Enterprise-RAG-Knowledge-Assistant) | Answers questions about your PDFs | Cites the page and passage |
-| [QueryMind](https://github.com/UsmanBari/QueryMind) | Plain English to SQL, with charts | Retries failed queries by itself |
+<p align="center">
+  <a href="https://github.com/UsmanBari/mizan-ai"><img src="assets/mizan.svg" width="49%" alt="Mizan AI: answers questions on Pakistan Stock Exchange reports with page citations. 88% against 58% for standard RAG."></a>
+  <a href="https://github.com/UsmanBari/trial-eligibility-transformer"><img src="assets/trials.svg" width="49%" alt="Clinical Trial Screener: test accuracy from 17% to 72% after fine-tuning."></a>
+  <a href="https://github.com/UsmanBari/Baseerah-"><img src="assets/baseerah.svg" width="49%" alt="Baseerah: a Quran app for web, Android and mosque kiosks."></a>
+  <a href="https://github.com/UsmanBari/Cutroom"><img src="assets/cutroom.svg" width="49%" alt="Cutroom: turns plain text into narrated 30 to 60 second videos."></a>
+  <a href="https://github.com/UsmanBari/nhsg-cash-disbursement-ai-2"><img src="assets/grants.svg" width="49%" alt="Grant Agents: two agents that check and pay grant cases, with 70 automated tests."></a>
+  <a href="https://github.com/UsmanBari/genai-restoration-studio"><img src="assets/restoration.svg" width="49%" alt="Image Restoration Studio: repairs images and turns photos into sketches."></a>
+</p>
 
-## Tools I use
+**🌐 Try them live:** [Mizan AI](https://mmizan-ai.netlify.app/) | [Baseerah](https://basseerah.netlify.app/) | [Enterprise RAG Assistant](https://usman-enterprise-rag-knowledge-model.netlify.app/) | [QueryMind](https://querymindd.netlify.app/)<br>
+**🎬 Watch:** [Trial screener demo](https://youtu.be/yTGi0hUCeyk) | [Image restoration demo](https://youtu.be/AfU6j4_NIp0)<br>
+**📄 Read:** [Mizan AI paper](https://github.com/UsmanBari/mizan-ai/blob/main/paper/mizan_paper.pdf)
 
-**AI:** LangGraph, RAG, LLM evaluation, LoRA, Whisper, ChromaDB  
-**Backend:** Python, FastAPI, ASP.NET Core, SQL, Docker  
-**Frontend:** TypeScript, React, Next.js, Angular, Tailwind CSS  
-**Healthcare:** FHIR R4, SMART on FHIR sandbox
+### 🛠️ What I use
+
+<img src="assets/stack.svg" width="100%" alt="AI: LangGraph, RAG, LLM evaluation, LoRA, PyTorch, Whisper, ChromaDB. Backend: Python, FastAPI, ASP.NET Core, SQL, Docker, GitHub Actions. Frontend: TypeScript, React, Next.js, Angular, Tailwind CSS. Healthcare: FHIR R4, SMART on FHIR.">
