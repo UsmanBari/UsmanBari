@@ -13,13 +13,13 @@
 - 🧪 I let the model handle language and let plain code handle decisions, then test against a real baseline
 - 🏆 1st in the Rawalpindi Board, FSc Part 1, 2022
 
-### ⭐ Top project
+### Top project
 
 <a href="mailto:usmanbari2005@gmail.com?subject=ChronicCare%20AI%20demo"><img src="assets/chroniccare.svg" width="100%" alt="ChronicCare AI pipeline: check in, compare, decide, verify, explain, doctor review. 92% correct on 51 synthetic check-ins and 3 of 3 emergencies caught."></a>
 
 <p align="center">The code is private. <a href="mailto:usmanbari2005@gmail.com?subject=ChronicCare%20AI%20demo">Ask me for a demo</a>.</p>
 
-### 🚀 More work
+### More work
 
 <p align="center">
   <a href="https://github.com/UsmanBari/mizan-ai"><img src="assets/mizan.svg" width="49%" alt="Mizan AI: answers questions on Pakistan Stock Exchange reports with page citations. 88% against 58% for standard RAG."></a>
@@ -30,10 +30,10 @@
   <a href="https://github.com/UsmanBari/genai-restoration-studio"><img src="assets/restoration.svg" width="49%" alt="Image Restoration Studio: repairs images and turns photos into sketches."></a>
 </p>
 
-**🌐 Try them live:** [Mizan AI](https://mmizan-ai.netlify.app/) | [Baseerah](https://basseerah.netlify.app/) | [Enterprise RAG Assistant](https://usman-enterprise-rag-knowledge-model.netlify.app/) | [QueryMind](https://querymindd.netlify.app/)<br>
-**🎬 Watch:** [Trial screener demo](https://youtu.be/yTGi0hUCeyk) | [Image restoration demo](https://youtu.be/AfU6j4_NIp0)<br>
-**📄 Read:** [Mizan AI paper](https://github.com/UsmanBari/mizan-ai/blob/main/paper/mizan_paper.pdf)
+**Try them live:** [Mizan AI](https://mmizan-ai.netlify.app/) | [Baseerah](https://basseerah.netlify.app/) | [Enterprise RAG Assistant](https://usman-enterprise-rag-knowledge-model.netlify.app/) | [QueryMind](https://querymindd.netlify.app/)<br>
+**Watch:** [Trial screener demo](https://youtu.be/yTGi0hUCeyk) | [Image restoration demo](https://youtu.be/AfU6j4_NIp0)<br>
+**Read:** [Mizan AI paper](https://github.com/UsmanBari/mizan-ai/blob/main/paper/mizan_paper.pdf)
 
-### 🛠️ What I use
+### What I use
 
 <img src="assets/stack.svg" width="100%" alt="AI: LangGraph, RAG, LLM evaluation, LoRA, PyTorch, Whisper, ChromaDB. Backend: Python, FastAPI, ASP.NET Core, SQL, Docker, GitHub Actions. Frontend: TypeScript, React, Next.js, Angular, Tailwind CSS. Healthcare: FHIR R4, SMART on FHIR.">
