@@ -2,6 +2,7 @@
 
 <p align="center">
   <a href="https://usmanbari-portfolio.netlify.app/"><img src="assets/btn-portfolio.svg" height="46" alt="Portfolio"></a>
+  <a href="https://usmanbari-portfolio.netlify.app/Usman_Bari_CV.pdf"><img src="assets/btn-resume.svg" height="46" alt="Resume"></a>
   <a href="https://www.linkedin.com/in/usman-bari-0b6806279/"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn"></a>
   <a href="mailto:usmanbari2005@gmail.com"><img src="assets/btn-email.svg" height="46" alt="Email"></a>
 </p>
